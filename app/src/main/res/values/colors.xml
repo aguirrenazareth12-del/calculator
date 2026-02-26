@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+<color name="fondo">#FDF5E6</color>
+    <color name="rosita">#FFC0CB</color>
+    <color name="rosa">#FFB6C1</color>
+    <color name="texto">#5D4037</color>
+</resources>

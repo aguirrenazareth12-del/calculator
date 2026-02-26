@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools"> <style name="Base.Theme.Calculadora"
+    parent="Theme.Material3.DayNight.NoActionBar"> <item
+    name="colorPrimary">@color/rosa</item> <item
+    name="android:statusBarColor">@color/fondo</item> </style> <style
+    name="Theme.Calculadora" parent="Base.Theme.Calculadora" /> </resources>
